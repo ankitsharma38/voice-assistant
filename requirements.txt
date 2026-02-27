@@ -1,0 +1,21 @@
+# Voice AI Assistant - Requirements
+# Python 3.10+
+
+# Environment
+python-dotenv==1.0.1
+
+# STT - Deepgram
+deepgram-sdk==3.7.7
+
+# LLM - OpenAI
+openai==1.54.5
+
+# TTS - ElevenLabs
+elevenlabs==1.9.0
+
+# Audio I/O
+PyAudio==0.2.14
+
+# Async utilities
+aiohttp==3.10.10
+asyncio-throttle==1.0.2
